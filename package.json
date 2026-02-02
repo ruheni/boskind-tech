@@ -35,7 +35,7 @@
     "bcryptjs": "^2.4.3",
     "daisyui": "^3.0.3",
     "embla-carousel-react": "8.0.0-rc05",
-    "eslint": "8.41.0",
+    "eslint": "9.26.0",
     "eslint-config-airbnb-typescript": "^17.0.0",
     "eslint-config-next": "13.4.4",
     "eslint-config-prettier": "^8.8.0",
